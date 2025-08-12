@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sosyal Medya Kartı</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-image: url('https://media.istockphoto.com/id/1530973530/tr/foto%C4%9Fraf/software-development-concept.jpg?s=612x612&w=0&k=20&c=CMdchuu_-4VbH5U0hhytikgSPTkxfPB4uHQ6X9Nzf-Y=');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    .card-box {
+      max-width: 400px;
+      margin: 60px auto;
+      background-color: rgba(255,255,255,0.95); /* Beyaza yakın iç renk */
+      border: 1px solid rgba(0,0,0,0.2);         /* İnce kenar çizgisi */
+      border-radius: 20px;
+      padding: 30px 20px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.3);      /* Daha belirgin gölge */
+      min-height: 550px;
+    }
+
+    .profile-img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      border: 3px solid #ddd;
+      transition: transform 0.6s ease;
+    }
+
+    .profile-img:hover {
+      transform: scale(1.08);
+    }
+
+    .social-icons {
+      margin-top: 40px;
+    }
+
+    .social-icons img {
+      height: 60px;
+      margin: 0 10px;
+      transition: transform 0.6s ease;
+    }
+
+    .social-icons img:hover {
+      transform: scale(1.08);
+    }
+
+    .bio-text {
+      font-size: 15px;
+      color: #333;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body class="text-center p-4">
+
+  <div class="card-box">
+    <img src="https://media.licdn.com/dms/image/v2/D4D03AQG9E95Zm9qzOg/profile-displayphoto-shrink_800_800/B4DZXcJHw8HIAc-/0/1743155135193?e=1758153600&v=beta&t=pv9pWhwBOFcTu6vzSaKEqky3xs0R9UdQObdhPqrU0FU" alt="Profil Fotoğrafı" class="profile-img">
+
+    <p class="bio-text px-3">
+      Bilgisayar Mühendisliği 2. sınıf öğrencisiyim. Gömülü sistemler ve yapay zeka alanlarında uzmanlaşmayı hedefliyorum. Python programlama dilinde yetkinliğimi artırırken, aynı zamanda yabancı dil becerilerimi geliştirerek küresel projelere katkı sunabilecek bir mühendis olma yolunda ilerliyorum. Gerçek dünya problemlerine çözüm üreten, disiplinli ve öğrenmeye açık bir yapıya sahibim.
+    </p>
+
+    <div class="social-icons d-flex justify-content-center">
+      <a href="https://www.instagram.com/emirhanpekcook/" target="_blank">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRECu61hMwZD49QiUJueRg2loDBrOeeAWd_Nw&s" alt="Instagram">
+      </a>
+      <a href="https://www.linkedin.com/in/emirhan-pek%C3%A7ok-597622288/" target="_blank">
+        <img src="https://store-images.s-microsoft.com/image/apps.46485.9007199266245564.44dc7699-748d-4c34-ba5e-d04eb48f7960.df3dbdf7-e6b9-4d2a-a5ad-3b91e430d172" alt="LinkedIn">
+      </a>
+      <a href="https://tr.pinterest.com/emirhanpekcok2035/" target="_blank">
+        <img src="https://play-lh.googleusercontent.com/6CFQQ0b9r5fzF1v6f0gIirWsOGL7sGWkJifuUQxxhbCMcBx5aSG_cNXpjDKDn5c1jwjq" alt="Pinterest">
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
